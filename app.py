@@ -83,6 +83,6 @@ if st.button("Verifier"):
         st.write(f"Probabilite spam : {results[BEST_MODEL]['spam_pct']:.1f}% (seuil : {RECALL_THRESHOLD*100:.0f}%, optimise pour recall maximal)")
         st.caption(f"Vote majoritaire (info) : {spam_votes}/4 modeles disent spam, moyenne = {avg_spam_pct:.1f}%")
 st.markdown(
-    "<p style='text-align: center; color: gray; margin-top: 40px;'>Developpe par Youssef Aoufi</p>",
+    "<p style='text-align: center; color: gray; margin-top: 40px;'>Developed by Youssef Aoufi</p>",
     unsafe_allow_html=True
 )
